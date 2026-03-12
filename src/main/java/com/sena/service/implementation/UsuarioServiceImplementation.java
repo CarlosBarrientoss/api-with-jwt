@@ -58,7 +58,7 @@ public class UsuarioServiceImplementation implements UsuarioService {
     }
 
     @Override
-    @Transactional(readOnly = true)
+    @Transactional
     public UsuarioDTO create(UsuarioDTO obj) {
         UsuarioValidator.save(obj);
 
@@ -72,7 +72,7 @@ public class UsuarioServiceImplementation implements UsuarioService {
     }
 
     @Override
-    @Transactional(readOnly = true)
+    @Transactional
     public UsuarioDTO update(Integer id, UsuarioDTO obj) {
         UsuarioValidator.save(obj);
         Usuario usuarioActual = repository.findById(id)

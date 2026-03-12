@@ -40,7 +40,7 @@ public class UsuarioController {
         return new ApiResponse<>(dto, true, "success").createResponse(HttpStatus.OK);
     }
 
-    @PostMapping
+    @PostMapping("/")
     public ResponseEntity<ApiResponse<UsuarioDTO>> create(@Valid @RequestBody UsuarioDTO obj){
         UsuarioDTO created=service.create(obj);
         return new ApiResponse<>(created, true, "success").createResponse(HttpStatus.CREATED);

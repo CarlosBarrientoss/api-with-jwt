@@ -16,7 +16,7 @@ import java.util.Map;
 
 @Service
 public class JwtService {
-    @Value("${jwt.expiration.time}")
+    @Value("${jwt.secret.key}")
     private String secretKey;
 
     @Value("${jwt.expiration.time}")

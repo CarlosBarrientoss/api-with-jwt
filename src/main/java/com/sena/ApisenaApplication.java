@@ -11,6 +11,7 @@ public class ApisenaApplication {
 	}
 
 }
+
 /*
 * 1 Spring boot started Security
 * 2 io.jsonwebtoken

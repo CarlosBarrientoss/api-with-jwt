@@ -20,6 +20,7 @@ public class ApiResponse<T> {
         this.ok = ok;
         this.message = message;
     }
+
     public ApiResponse(T data, boolean ok) {
         this.data = data;
         this.ok = ok;

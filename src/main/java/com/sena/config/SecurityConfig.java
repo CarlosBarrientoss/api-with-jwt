@@ -36,7 +36,7 @@ public class SecurityConfig {
                         //.requestMatchers(HttpMethod.POST, "/api/usuarios").permitAll()
                         .requestMatchers("/api/admin/**").hasRole("ADMIN")
                         .requestMatchers("/api/productos/**").authenticated()
-                        .requestMatchers("/api/usuarios/**").authenticated()
+                        .requestMatchers("/api/usuarios/**").permitAll()
                         .anyRequest().authenticated()
                 )
                 .sessionManagement(session -> session
